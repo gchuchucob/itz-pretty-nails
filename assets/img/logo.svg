@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Itz Pretty Nails">
+  <!-- Fondo -->
+  <circle cx="32" cy="32" r="31" fill="#fbf4ea" stroke="#4b1e4e" stroke-width="2"/>
+  <!-- Tapa del esmalte -->
+  <rect x="26" y="9" width="12" height="18" rx="3" fill="#4b1e4e"/>
+  <rect x="28.5" y="11" width="2.5" height="13" rx="1.2" fill="#ffffff" opacity=".35"/>
+  <!-- Cuello -->
+  <rect x="23" y="26" width="18" height="5" rx="1.5" fill="#2e1230"/>
+  <!-- Frasco -->
+  <path d="M19 37c0-3.3 2.7-6 6-6h14c3.3 0 6 2.7 6 6v14c0 3.3-2.7 6-6 6H25c-3.3 0-6-2.7-6-6V37z" fill="#f2803f"/>
+  <!-- Nivel del esmalte -->
+  <path d="M19 44c4 2 8.7 2 13 0s9-2 13 0v7c0 3.3-2.7 6-6 6H25c-3.3 0-6-2.7-6-6v-7z" fill="#1d7a7a"/>
+  <!-- Brillo del vidrio -->
+  <rect x="22.5" y="35" width="3" height="15" rx="1.5" fill="#ffffff" opacity=".45"/>
+  <!-- Destello -->
+  <path d="M49 12l1.6 4.4L55 18l-4.4 1.6L49 24l-1.6-4.4L43 18l4.4-1.6z" fill="#f2803f"/>
+  <path d="M13 22l1 2.6 2.6 1-2.6 1-1 2.6-1-2.6-2.6-1 2.6-1z" fill="#1d7a7a"/>
+</svg>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Galería de trabajos · Itz Pretty Nails</title>
+  <meta name="description" content="Fotos reales de nuestro trabajo en uñas. Filtra por estilo y pide el tuyo.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="Itz Pretty Nails, inicio"><img src="assets/img/logo.svg" alt="" width="40" height="40">Itz Pretty <span>Nails</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg class="hi" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="galeria.html" aria-current="page">Galería</a></li>
+        <li><a href="catalogo.html">Estilos</a></li>
+        <li><a class="btn btn-orange" href="citas.html">Agendar cita</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+  <section class="container page-head">
+    <h1>Galería de trabajos</h1>
+    <p class="lead">Fotos reales de nuestro trabajo. Filtra por estilo y pide el tuyo.</p>
+  </section>
+
+  <section class="container section section-flush">
+    <div class="chips" role="group" aria-label="Filtrar por estilo" data-filter-for="#galeria">
+      <button class="chip" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+      <button class="chip" type="button" data-filter="minimal" aria-pressed="false">Minimal</button>
+      <button class="chip" type="button" data-filter="bold" aria-pressed="false">Bold &amp; bright</button>
+      <button class="chip" type="button" data-filter="artistica" aria-pressed="false">Artística</button>
+      <button class="chip" type="button" data-filter="glam" aria-pressed="false">Glam &amp; glitter</button>
+      <button class="chip" type="button" data-filter="french" aria-pressed="false">French twist</button>
+    </div>
+
+    <div class="gallery" id="galeria">
+      <figure data-cat="minimal">
+        <img src="assets/img/trabajo-1.jpg" alt="Manicura nude minimalista con punta francesa" loading="lazy" width="600" height="600">
+        <figcaption><span>Minimal nude</span><a href="citas.html?diseno=Minimal%20nude">Quiero este</a></figcaption>
+      </figure>
+      <figure data-cat="bold">
+        <img src="assets/img/trabajo-2.jpg" alt="Uñas naranjas y turquesas con formas geométricas" loading="lazy" width="600" height="600">
+        <figcaption><span>Bold naranja</span><a href="citas.html?diseno=Bold%20naranja">Quiero este</a></figcaption>
+      </figure>
+      <figure data-cat="artistica">
+        <img src="assets/img/trabajo-3.jpg" alt="Uñas con arte de mármol turquesa y dorado" loading="lazy" width="600" height="600">
+        <figcaption><span>Mármol turquesa</span><a href="citas.html?diseno=Marmol%20turquesa">Quiero este</a></figcaption>
+      </figure>
+      <figure data-cat="glam">
+        <img src="assets/img/trabajo-4.jpg" alt="Uñas moradas con foil dorado" loading="lazy" width="600" height="600">
+        <figcaption><span>Foil morado</span><a href="citas.html?diseno=Foil%20morado">Quiero este</a></figcaption>
+      </figure>
+      <figure data-cat="french">
+        <img src="assets/img/trabajo-5.jpg" alt="Punta francesa con toque turquesa" loading="lazy" width="600" height="600">
+        <figcaption><span>French turquesa</span><a href="citas.html?diseno=French%20turquesa">Quiero este</a></figcaption>
+      </figure>
+      <figure data-cat="bold">
+        <img src="assets/img/trabajo-6.jpg" alt="Uñas naranjas con líneas doradas" loading="lazy" width="600" height="600">
+        <figcaption><span>Naranja y oro</span><a href="citas.html?diseno=Naranja%20y%20oro">Quiero este</a></figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="logo"><img src="assets/img/logo.svg" alt="" width="40" height="40">Itz Pretty <span>Nails</span></p>
+      <p>Inspiración para hacerlo a tu manera.</p>
+    </div>
+    <div>
+      <h3>Explora</h3>
+      <ul>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="catalogo.html">Estilos</a></li>
+        <li><a href="citas.html">Agendar cita</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contacto</h3>
+      <ul>
+        <li><a href="citas.html" data-wa="">WhatsApp</a></li>
+        <li>Lun a sáb · 10:00 a 19:00</li>
+        <li><a href="privacidad.html">Aviso de privacidad</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="container copy">© <span data-year>2026</span> Itz Pretty Nails. Todos los derechos reservados.</p>
+</footer>
+
+<a class="wa-float" href="citas.html" data-wa="" aria-label="Escribir por WhatsApp"><svg class="hi" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H8.25m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H12m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 0 1-2.555-.337A5.972 5.972 0 0 1 5.41 20.97a5.969 5.969 0 0 1-.474-.065 4.48 4.48 0 0 0 .978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25Z"/></svg>WhatsApp</a>
+</body>
+</html>

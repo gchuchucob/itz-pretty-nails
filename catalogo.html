@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Estilos de uñas · Itz Pretty Nails</title>
+  <meta name="description" content="Explora los estilos de uñas que ofrecemos: acrílicas, gel, semipermanente, nail art, french y más. Mira el álbum de trabajos reales.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="Itz Pretty Nails, inicio"><img src="assets/img/logo.svg" alt="" width="40" height="40">Itz Pretty <span>Nails</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg class="hi" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="catalogo.html" aria-current="page">Estilos</a></li>
+        <li><a class="btn btn-orange" href="citas.html">Agendar cita</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+  <section class="container page-head">
+    <h1>Estilos de uñas</h1>
+    <p class="lead">Elige un estilo para ver los trabajos que he realizado. Encuentra tu favorito y agenda tu cita.</p>
+  </section>
+
+  <section class="container section section-flush">
+    <div class="styles-grid" id="estilos">
+
+      <!-- ——— Acrílicas ——— -->
+      <button class="style-btn" type="button" data-open-album="acrilicas" aria-expanded="false">
+        <span class="style-btn-img">
+          <img src="assets/img/estilo-acrilicas.jpg" alt="" loading="lazy" width="400" height="400">
+        </span>
+        <span class="style-btn-label">Acrílicas</span>
+        <span class="style-btn-count">6 trabajos</span>
+      </button>
+
+      <!-- ——— Gel ——— -->
+      <button class="style-btn" type="button" data-open-album="gel" aria-expanded="false">
+        <span class="style-btn-img">
+          <img src="assets/img/estilo-gel.jpg" alt="" loading="lazy" width="400" height="400">
+        </span>
+        <span class="style-btn-label">Gel</span>
+        <span class="style-btn-count">6 trabajos</span>
+      </button>
+
+      <!-- ——— Semipermanente ——— -->
+      <button class="style-btn" type="button" data-open-album="semi" aria-expanded="false">
+        <span class="style-btn-img">
+          <img src="assets/img/estilo-semi.jpg" alt="" loading="lazy" width="400" height="400">
+        </span>
+        <span class="style-btn-label">Semipermanente</span>
+        <span class="style-btn-count">6 trabajos</span>
+      </button>
+
+      <!-- ——— Nail Art ——— -->
+      <button class="style-btn" type="button" data-open-album="nailart" aria-expanded="false">
+        <span class="style-btn-img">
+          <img src="assets/img/estilo-nailart.jpg" alt="" loading="lazy" width="400" height="400">
+        </span>
+        <span class="style-btn-label">Nail Art</span>
+        <span class="style-btn-count">6 trabajos</span>
+      </button>
+
+      <!-- ——— French ——— -->
+      <button class="style-btn" type="button" data-open-album="french" aria-expanded="false">
+        <span class="style-btn-img">
+          <img src="assets/img/estilo-french.jpg" alt="" loading="lazy" width="400" height="400">
+        </span>
+        <span class="style-btn-label">French</span>
+        <span class="style-btn-count">6 trabajos</span>
+      </button>
+
+      <!-- ——— Naturales ——— -->
+      <button class="style-btn" type="button" data-open-album="naturales" aria-expanded="false">
+        <span class="style-btn-img">
+          <img src="assets/img/estilo-naturales.jpg" alt="" loading="lazy" width="400" height="400">
+        </span>
+        <span class="style-btn-label">Naturales</span>
+        <span class="style-btn-count">6 trabajos</span>
+      </button>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ÁLBUMES — Uno por estilo. Cada <section> es un panel oculto
+       que se muestra al tocar la tarjeta del estilo.
+       Para agregar fotos: copia un <figure> y cambia la imagen.
+       ============================================================ -->
+
+  <!-- Álbum: Acrílicas -->
+  <section class="album" id="album-acrilicas" hidden aria-label="Álbum de acrílicas">
+    <div class="container">
+      <div class="album-head">
+        <h2>Acrílicas</h2>
+        <button class="btn btn-close-album" type="button" data-close-album aria-label="Cerrar álbum">
+          <svg class="hi" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
+          Cerrar
+        </button>
+      </div>
+      <p class="lead">Extensión y forma con polvo acrílico. Resistentes y versátiles.</p>
+      <div class="album-gallery">
+        <figure>
+          <img src="assets/img/acrilicas-1.jpg" alt="Uñas acrílicas almendra color nude" loading="lazy" width="600" height="600">
+          <figcaption><span>Almendra nude</span><a class="btn btn-wa btn-sm" data-wa-item="Acrílicas — Almendra nude" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/acrilicas-2.jpg" alt="Acrílicas stiletto rosa" loading="lazy" width="600" height="600">
+          <figcaption><span>Stiletto rosa</span><a class="btn btn-wa btn-sm" data-wa-item="Acrílicas — Stiletto rosa" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/acrilicas-3.jpg" alt="Acrílicas coffin con diseño mármol" loading="lazy" width="600" height="600">
+          <figcaption><span>Coffin mármol</span><a class="btn btn-wa btn-sm" data-wa-item="Acrílicas — Coffin mármol" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/acrilicas-4.jpg" alt="Acrílicas cuadradas blancas" loading="lazy" width="600" height="600">
+          <figcaption><span>Cuadradas blancas</span><a class="btn btn-wa btn-sm" data-wa-item="Acrílicas — Cuadradas blancas" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/acrilicas-5.jpg" alt="Acrílicas con glitter dorado" loading="lazy" width="600" height="600">
+          <figcaption><span>Glitter dorado</span><a class="btn btn-wa btn-sm" data-wa-item="Acrílicas — Glitter dorado" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/acrilicas-6.jpg" alt="Acrílicas ombré rosa y blanco" loading="lazy" width="600" height="600">
+          <figcaption><span>Ombré rosa</span><a class="btn btn-wa btn-sm" data-wa-item="Acrílicas — Ombré rosa" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+      </div>
+      <div class="album-cta">
+        <a class="btn btn-orange" href="citas.html?servicio=Acrílicas">Agendar cita de acrílicas</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Álbum: Gel -->
+  <section class="album" id="album-gel" hidden aria-label="Álbum de gel">
+    <div class="container">
+      <div class="album-head">
+        <h2>Gel</h2>
+        <button class="btn btn-close-album" type="button" data-close-album aria-label="Cerrar álbum">
+          <svg class="hi" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
+          Cerrar
+        </button>
+      </div>
+      <p class="lead">Acabado brillante con curado en lámpara UV/LED. Duración de hasta 3 semanas.</p>
+      <div class="album-gallery">
+        <figure>
+          <img src="assets/img/gel-1.jpg" alt="Gel turquesa brillante" loading="lazy" width="600" height="600">
+          <figcaption><span>Turquesa brillante</span><a class="btn btn-wa btn-sm" data-wa-item="Gel — Turquesa brillante" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/gel-2.jpg" alt="Gel rojo cereza" loading="lazy" width="600" height="600">
+          <figcaption><span>Rojo cereza</span><a class="btn btn-wa btn-sm" data-wa-item="Gel — Rojo cereza" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/gel-3.jpg" alt="Gel nude con foil" loading="lazy" width="600" height="600">
+          <figcaption><span>Nude con foil</span><a class="btn btn-wa btn-sm" data-wa-item="Gel — Nude con foil" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/gel-4.jpg" alt="Gel morado degradado" loading="lazy" width="600" height="600">
+          <figcaption><span>Morado degradado</span><a class="btn btn-wa btn-sm" data-wa-item="Gel — Morado degradado" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/gel-5.jpg" alt="Gel blanco perla" loading="lazy" width="600" height="600">
+          <figcaption><span>Blanco perla</span><a class="btn btn-wa btn-sm" data-wa-item="Gel — Blanco perla" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/gel-6.jpg" alt="Gel negro con diseño" loading="lazy" width="600" height="600">
+          <figcaption><span>Negro con diseño</span><a class="btn btn-wa btn-sm" data-wa-item="Gel — Negro con diseño" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+      </div>
+      <div class="album-cta">
+        <a class="btn btn-orange" href="citas.html?servicio=Gel">Agendar cita de gel</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Álbum: Semipermanente -->
+  <section class="album" id="album-semi" hidden aria-label="Álbum de semipermanente">
+    <div class="container">
+      <div class="album-head">
+        <h2>Semipermanente</h2>
+        <button class="btn btn-close-album" type="button" data-close-album aria-label="Cerrar álbum">
+          <svg class="hi" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
+          Cerrar
+        </button>
+      </div>
+      <p class="lead">Color duradero sobre tu uña natural, sin extensión. Ideal para un look limpio.</p>
+      <div class="album-gallery">
+        <figure>
+          <img src="assets/img/semi-1.jpg" alt="Semipermanente rosa pastel" loading="lazy" width="600" height="600">
+          <figcaption><span>Rosa pastel</span><a class="btn btn-wa btn-sm" data-wa-item="Semipermanente — Rosa pastel" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/semi-2.jpg" alt="Semipermanente vino" loading="lazy" width="600" height="600">
+          <figcaption><span>Vino</span><a class="btn btn-wa btn-sm" data-wa-item="Semipermanente — Vino" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/semi-3.jpg" alt="Semipermanente coral" loading="lazy" width="600" height="600">
+          <figcaption><span>Coral</span><a class="btn btn-wa btn-sm" data-wa-item="Semipermanente — Coral" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/semi-4.jpg" alt="Semipermanente nude" loading="lazy" width="600" height="600">
+          <figcaption><span>Nude clásico</span><a class="btn btn-wa btn-sm" data-wa-item="Semipermanente — Nude clásico" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/semi-5.jpg" alt="Semipermanente azul cielo" loading="lazy" width="600" height="600">
+          <figcaption><span>Azul cielo</span><a class="btn btn-wa btn-sm" data-wa-item="Semipermanente — Azul cielo" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/semi-6.jpg" alt="Semipermanente lila" loading="lazy" width="600" height="600">
+          <figcaption><span>Lila</span><a class="btn btn-wa btn-sm" data-wa-item="Semipermanente — Lila" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+      </div>
+      <div class="album-cta">
+        <a class="btn btn-orange" href="citas.html?servicio=Semipermanente">Agendar cita de semipermanente</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Álbum: Nail Art -->
+  <section class="album" id="album-nailart" hidden aria-label="Álbum de nail art">
+    <div class="container">
+      <div class="album-head">
+        <h2>Nail Art</h2>
+        <button class="btn btn-close-album" type="button" data-close-album aria-label="Cerrar álbum">
+          <svg class="hi" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
+          Cerrar
+        </button>
+      </div>
+      <p class="lead">Diseños a mano alzada, stickers, piedras, foil y lo que imagines.</p>
+      <div class="album-gallery">
+        <figure>
+          <img src="assets/img/nailart-1.jpg" alt="Nail art flores pintadas a mano" loading="lazy" width="600" height="600">
+          <figcaption><span>Flores a mano</span><a class="btn btn-wa btn-sm" data-wa-item="Nail Art — Flores a mano" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/nailart-2.jpg" alt="Nail art geométrico" loading="lazy" width="600" height="600">
+          <figcaption><span>Geométrico</span><a class="btn btn-wa btn-sm" data-wa-item="Nail Art — Geométrico" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/nailart-3.jpg" alt="Nail art con piedras y cristales" loading="lazy" width="600" height="600">
+          <figcaption><span>Piedras y cristales</span><a class="btn btn-wa btn-sm" data-wa-item="Nail Art — Piedras y cristales" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/nailart-4.jpg" alt="Nail art mármol y dorado" loading="lazy" width="600" height="600">
+          <figcaption><span>Mármol y dorado</span><a class="btn btn-wa btn-sm" data-wa-item="Nail Art — Mármol y dorado" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/nailart-5.jpg" alt="Nail art animal print" loading="lazy" width="600" height="600">
+          <figcaption><span>Animal print</span><a class="btn btn-wa btn-sm" data-wa-item="Nail Art — Animal print" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/nailart-6.jpg" alt="Nail art abstracto" loading="lazy" width="600" height="600">
+          <figcaption><span>Abstracto</span><a class="btn btn-wa btn-sm" data-wa-item="Nail Art — Abstracto" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+      </div>
+      <div class="album-cta">
+        <a class="btn btn-orange" href="citas.html?servicio=Nail Art">Agendar cita de nail art</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Álbum: French -->
+  <section class="album" id="album-french" hidden aria-label="Álbum de french">
+    <div class="container">
+      <div class="album-head">
+        <h2>French</h2>
+        <button class="btn btn-close-album" type="button" data-close-album aria-label="Cerrar álbum">
+          <svg class="hi" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
+          Cerrar
+        </button>
+      </div>
+      <p class="lead">El clásico que nunca falla, con variantes modernas de color y forma.</p>
+      <div class="album-gallery">
+        <figure>
+          <img src="assets/img/french-1.jpg" alt="French clásico blanco" loading="lazy" width="600" height="600">
+          <figcaption><span>Clásico blanco</span><a class="btn btn-wa btn-sm" data-wa-item="French — Clásico blanco" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/french-2.jpg" alt="French con línea de color" loading="lazy" width="600" height="600">
+          <figcaption><span>Línea de color</span><a class="btn btn-wa btn-sm" data-wa-item="French — Línea de color" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/french-3.jpg" alt="French invertido" loading="lazy" width="600" height="600">
+          <figcaption><span>Invertido</span><a class="btn btn-wa btn-sm" data-wa-item="French — Invertido" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/french-4.jpg" alt="French con glitter" loading="lazy" width="600" height="600">
+          <figcaption><span>Con glitter</span><a class="btn btn-wa btn-sm" data-wa-item="French — Con glitter" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/french-5.jpg" alt="French doble línea" loading="lazy" width="600" height="600">
+          <figcaption><span>Doble línea</span><a class="btn btn-wa btn-sm" data-wa-item="French — Doble línea" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/french-6.jpg" alt="French baby boomer" loading="lazy" width="600" height="600">
+          <figcaption><span>Baby boomer</span><a class="btn btn-wa btn-sm" data-wa-item="French — Baby boomer" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+      </div>
+      <div class="album-cta">
+        <a class="btn btn-orange" href="citas.html?servicio=French">Agendar cita de french</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Álbum: Naturales -->
+  <section class="album" id="album-naturales" hidden aria-label="Álbum de naturales">
+    <div class="container">
+      <div class="album-head">
+        <h2>Naturales</h2>
+        <button class="btn btn-close-album" type="button" data-close-album aria-label="Cerrar álbum">
+          <svg class="hi" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
+          Cerrar
+        </button>
+      </div>
+      <p class="lead">Cuidado y embellecimiento de tu uña natural. Limpio y elegante.</p>
+      <div class="album-gallery">
+        <figure>
+          <img src="assets/img/naturales-1.jpg" alt="Manicura natural con brillo" loading="lazy" width="600" height="600">
+          <figcaption><span>Brillo natural</span><a class="btn btn-wa btn-sm" data-wa-item="Naturales — Brillo natural" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/naturales-2.jpg" alt="Uñas naturales con aceite" loading="lazy" width="600" height="600">
+          <figcaption><span>Tratamiento con aceite</span><a class="btn btn-wa btn-sm" data-wa-item="Naturales — Tratamiento con aceite" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/naturales-3.jpg" alt="Manicura japonesa" loading="lazy" width="600" height="600">
+          <figcaption><span>Manicura japonesa</span><a class="btn btn-wa btn-sm" data-wa-item="Naturales — Manicura japonesa" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/naturales-4.jpg" alt="Uñas naturales forma almendra" loading="lazy" width="600" height="600">
+          <figcaption><span>Forma almendra</span><a class="btn btn-wa btn-sm" data-wa-item="Naturales — Forma almendra" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/naturales-5.jpg" alt="Nude transparente" loading="lazy" width="600" height="600">
+          <figcaption><span>Nude transparente</span><a class="btn btn-wa btn-sm" data-wa-item="Naturales — Nude transparente" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/naturales-6.jpg" alt="Fortalecimiento con queratina" loading="lazy" width="600" height="600">
+          <figcaption><span>Fortalecimiento</span><a class="btn btn-wa btn-sm" data-wa-item="Naturales — Fortalecimiento" href="citas.html">Quiero este</a></figcaption>
+        </figure>
+      </div>
+      <div class="album-cta">
+        <a class="btn btn-orange" href="citas.html?servicio=Naturales">Agendar cita de naturales</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="logo"><img src="assets/img/logo.svg" alt="" width="40" height="40">Itz Pretty <span>Nails</span></p>
+      <p>Inspiración para hacerlo a tu manera.</p>
+    </div>
+    <div>
+      <h3>Explora</h3>
+      <ul>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="catalogo.html">Estilos</a></li>
+        <li><a href="citas.html">Agendar cita</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contacto</h3>
+      <ul>
+        <li><a href="citas.html" data-wa="">WhatsApp</a></li>
+        <li>Lun a sáb · 10:00 a 19:00</li>
+        <li><a href="privacidad.html">Aviso de privacidad</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="container copy">© <span data-year>2026</span> Itz Pretty Nails. Todos los derechos reservados.</p>
+</footer>
+
+<a class="wa-float" href="citas.html" data-wa="" aria-label="Escribir por WhatsApp"><svg class="hi" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H8.25m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H12m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 0 1-2.555-.337A5.972 5.972 0 0 1 5.41 20.97a5.969 5.969 0 0 1-.474-.065 4.48 4.48 0 0 0 .978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25Z"/></svg>WhatsApp</a>
+</body>
+</html>

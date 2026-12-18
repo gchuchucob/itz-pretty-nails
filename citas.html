@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Agenda tu cita · Itz Pretty Nails</title>
+    <meta
+      name="description"
+      content="Agenda tu cita de uñas. Llena el formulario y te respondemos por WhatsApp."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="index.html" aria-label="Itz Pretty Nails, inicio"
+          ><img src="assets/img/logo.svg" alt="" width="40" height="40">Itz Pretty <span>Nails</span></a
+        >
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+          aria-label="Abrir menú"
+        >
+          <svg class="hi" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
+        </button>
+        <nav class="menu" id="menu" aria-label="Principal">
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="catalogo.html">Estilos</a></li>
+            <li>
+              <a class="btn btn-orange" href="citas.html" aria-current="page"
+                >Agendar cita</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="container page-head">
+        <h1>Agenda tu cita</h1>
+        <p class="lead">
+          Llena el formulario y se abrirá WhatsApp con tu solicitud. Te
+          confirmamos tu horario por ahí.
+        </p>
+      </section>
+
+      <section class="container section section-flush">
+        <form id="form-cita" class="form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="nombre">Nombre</label>
+              <input
+                id="nombre"
+                name="nombre"
+                type="text"
+                autocomplete="given-name"
+                maxlength="60"
+                required
+              />
+              <p class="error" id="err-nombre" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="whatsapp">WhatsApp (con lada)</label>
+              <input
+                id="whatsapp"
+                name="whatsapp"
+                type="tel"
+                autocomplete="tel"
+                inputmode="tel"
+                maxlength="20"
+                required
+              />
+              <p class="error" id="err-whatsapp" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="edad">Edad</label>
+              <input
+                id="edad"
+                name="edad"
+                type="number"
+                inputmode="numeric"
+                min="15"
+                max="99"
+                required
+              />
+              <p class="hint">Este servicio es para mayores de 15 años.</p>
+              <p class="error" id="err-edad" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="servicio">Servicio</label>
+              <select id="servicio" name="servicio" required>
+                <option value="">Elige un servicio</option>
+                <option>Manicure clásica</option>
+                <option>Gel</option>
+                <option>Acrílico</option>
+                <option>Nail art a medida</option>
+                <option>Retiro de gel o acrílico</option>
+                <option>Pedicure</option>
+              </select>
+              <p class="error" id="err-servicio" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div id="bloque-tutor" class="field" hidden>
+            <label class="check">
+              <input type="checkbox" id="tutor" name="tutor" />
+              <span>Soy madre, padre o tutor y autorizo esta cita.</span>
+            </label>
+            <p class="error" id="err-tutor" aria-live="polite"></p>
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="fecha">Fecha</label>
+              <input id="fecha" name="fecha" type="date" required />
+              <p class="error" id="err-fecha" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="hora">Horario</label>
+              <select id="hora" name="hora" required>
+                <option value="">Elige un horario</option>
+                <option>10:00</option>
+                <option>11:00</option>
+                <option>12:00</option>
+                <option>13:00</option>
+                <option>14:00</option>
+                <option>15:00</option>
+                <option>16:00</option>
+                <option>17:00</option>
+                <option>18:00</option>
+                <option>19:00</option>
+              </select>
+              <p class="error" id="err-hora" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="diseno">Referencia del diseño (opcional)</label>
+            <input
+              id="diseno"
+              name="diseno"
+              type="text"
+              maxlength="300"
+              aria-describedby="ayuda-diseno"
+            />
+            <p class="hint" id="ayuda-diseno">
+              Pega un enlace de Instagram o Pinterest, o descríbelo. Las fotos
+              las puedes enviar después en el chat de WhatsApp.
+            </p>
+          </div>
+
+          <div class="field">
+            <label for="comentarios">Comentarios (opcional)</label>
+            <textarea
+              id="comentarios"
+              name="comentarios"
+              maxlength="500"
+            ></textarea>
+          </div>
+
+          <div class="field">
+            <label class="check">
+              <input
+                type="checkbox"
+                id="privacidad"
+                name="privacidad"
+                required
+              />
+              <span
+                >He leído el <a href="privacidad.html">aviso de privacidad</a> y
+                acepto que mis datos se usen para agendar mi cita.</span
+              >
+            </label>
+            <p class="error" id="err-privacidad" aria-live="polite"></p>
+          </div>
+
+          <div class="hp" aria-hidden="true">
+            <label for="website">No llenar este campo</label>
+            <input
+              id="website"
+              name="website"
+              type="text"
+              tabindex="-1"
+              autocomplete="off"
+            />
+          </div>
+
+          <button class="btn btn-wa" type="submit">Enviar por WhatsApp</button>
+
+          <p class="notice" id="aviso-envio" role="status" hidden>
+            Se abrió WhatsApp con tu solicitud. Envíala para terminar.
+            <a
+              id="wa-respaldo"
+              href="https://wa.me/525517597979"
+              target="_blank"
+              rel="noopener noreferrer"
+              >¿No se abrió? Toca aquí.</a
+            >
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="logo"><img src="assets/img/logo.svg" alt="" width="40" height="40">Itz Pretty <span>Nails</span></p>
+          <p>Inspiración para hacerlo a tu manera.</p>
+        </div>
+        <div>
+          <h3>Explora</h3>
+          <ul>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="catalogo.html">Estilos</a></li>
+            <li><a href="citas.html">Agendar cita</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contacto</h3>
+          <ul>
+            <li><a href="citas.html" data-wa="">WhatsApp</a></li>
+            <li>Lun a sáb · 10:00 a 19:00</li>
+            <li><a href="privacidad.html">Aviso de privacidad</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="container copy">
+        © <span data-year>2026</span> Itz Pretty Nails. Todos los derechos reservados.
+      </p>
+    </footer>
+
+    <a
+      class="wa-float"
+      href="citas.html"
+      data-wa=""
+      aria-label="Escribir por WhatsApp"
+      ><svg class="hi" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H8.25m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H12m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 0 1-2.555-.337A5.972 5.972 0 0 1 5.41 20.97a5.969 5.969 0 0 1-.474-.065 4.48 4.48 0 0 0 .978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25Z"/></svg>WhatsApp</a
+    >
+  </body>
+</html>
