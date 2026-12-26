@@ -1,4 +1,4 @@
-/* Itz Pretty Nails · js/main.js
+/* Itz Pretty Studio · js/main.js
  * Sin dependencias y sin guardar datos en el navegador.
  * Lo que la persona escribe en el formulario se envía directo a WhatsApp.
  */
@@ -7,7 +7,7 @@
 
   // ===== CONFIGURACIÓN: cambia solo estos datos =====
   var CONFIG = {
-    marca: 'Itz Pretty Nails',
+    marca: 'Itz Pretty Studio',
     whatsapp: '525517597979', // 52 (México) + 5517597979
     mensajeBase: 'Hola, quiero información sobre sus servicios.'
   };
@@ -250,6 +250,28 @@
     });
   }
 
+  function iniciarReveal() {
+    var items = document.querySelectorAll('.section, .panel, .banner, .style-card, .gallery figure, .album-gallery figure, .trend, .hero-actions, .step, .cita-info-card, .form');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('is-visible'); });
+      return;
+    }
+    items.forEach(function (el) {
+      if (!el.classList.contains('reveal') && !el.classList.contains('reveal-scale')) {
+        el.classList.add('reveal');
+      }
+    });
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    items.forEach(function (el) { observer.observe(el); });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('[data-year]').forEach(function (el) {
       el.textContent = new Date().getFullYear();
@@ -258,6 +280,7 @@
     iniciarEnlacesWhatsApp();
     iniciarFiltros();
     iniciarAlbumes();
+    iniciarReveal();
     var form = document.getElementById('form-cita');
     if (form) iniciarCita(form);
   });
